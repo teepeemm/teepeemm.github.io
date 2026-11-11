@@ -63,6 +63,19 @@ PDF Validators:
 <!-- UDOIT: Canvas checks for existence of tags and title -->
 Note that Ally appears many times in the false negatives list, and also will readily award false positives.
 It's judgement probably shouldn't be trusted, but if it's judging you, you have to jump through a hoop and uncomment the `math/alt/use` line.
+* Similarly, Adobe and PAC appear in the false negatives list but are not &ldquo;other PDF validators that can handle math&rdquo; because they validate against PDF version 1.7 not 2.0.
+If you must create an accessibility report showing that your document is compliant, use veraPDF.
+If you must use Adobe or PAC, then try
+``` latex
+\DocumentMetadata{
+    lang=en,
+    tagging=on,
+    pdfstandard=ua-1
+}
+\documentclass{...}
+\usepackage{unicode-math}
+```
+but your document will be less accessible. 
 
 PDF Screen readers:
 -----------
