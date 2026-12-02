@@ -1,7 +1,7 @@
 
 Accessible PDF files using LaTeX
 ===========================
-* The [MathFest poster](https://teepeemm.github.io/accessibility/poster/poster.pdf), [its TeX source](https://teepeemm.github.io/accessibility/poster/poster.tex), and its [reading by NVDA in Foxit](https://teepeemm.github.io/accessibility/poster/poster.mp3) (and [the graphic](https://teepeemm.github.io/accessibility/poster/MathStats-CMYK_primary.jpg))
+* The [MathFest '26 poster](https://teepeemm.github.io/accessibility/poster/poster.pdf), [its TeX source](https://teepeemm.github.io/accessibility/poster/poster.tex), and its [reading by NVDA in Foxit](https://teepeemm.github.io/accessibility/poster/poster.mp3) (and [the graphic](https://teepeemm.github.io/accessibility/poster/MathStats-CMYK_primary.jpg))
 * Make sure you have the latest TeX version, and have [updated your packages](https://tex.stackexchange.com/q/55437/107497)
 * As the first commands, use
 ``` latex
